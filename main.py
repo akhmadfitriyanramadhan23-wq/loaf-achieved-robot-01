@@ -8,8 +8,9 @@ one amber eye squinting with pride, a flour handprint on its cheek) to
 /output/entry.png, falling back to ./output/entry.png when /output is not
 writable. Standard library only; the copy is byte-identical every run.
 
-Revision: image resized to 1024x1024 and palette-quantized so the PNG sits
-well under the 1 MiB gate while keeping the flour cloud and crust detail.
+Revision: image resized to exactly 1024x1024 px (the kit's square gate) and
+palette-quantized to 463,121 bytes, well under the 1 MiB (1,048,576-byte)
+size gate enforced below, while keeping the flour cloud and crust detail.
 """
 
 import os
